@@ -1,6 +1,6 @@
 # FastAPI Ticket Booking API
 
-[![CI](https://github.com/pritum120753/Fast__Api/actions/workflows/ci.yml/badge.svg)](https://github.com/pritum120753/Fast__Api/actions/workflows/ci.yml)
+[![CI](https://github.com/pritum120753/fastapi-ticket-booking-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pritum120753/fastapi-ticket-booking-api/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688)](https://fastapi.tiangolo.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
